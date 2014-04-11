@@ -47,4 +47,28 @@ apple & orange & grapes
 one   &  two   &  three
 ```
 
+## Javascript object properties
+
+```
+var x = {
+  foo: "hello",
+  someLongProp: "some other value",
+  x: { x: 12, y: 13 }
+};
+```
+
+- `(?<=:) /l0l1f`
+
+```
+var x = {
+  foo:          "hello",
+  someLongProp: "some other value",
+  x:            { x: 12, y: 13 }
+};
+```
+
+Features:
+* keeps `:` with the property name (required by JS)
+* does not change literal objects that appear as property values
+
 ##**Please contribute your examples here!!**
