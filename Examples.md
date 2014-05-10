@@ -71,4 +71,22 @@ Features:
 * keeps `:` with the property name (required by JS)
 * does not change literal objects that appear as property values
 
+## CSS
+```
+-webkit-border-radius: 50%;
+-moz-border-radius: 50%;
+-ms-border-radius: 50%;
+-o-border-radius: 50%;
+border-radius: 50%;
+```
+`:/r0cl`
+```
+-webkit-border-radius: 50%;
+   -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+     -o-border-radius: 50%;
+        border-radius: 50%;
+```
+
+
 ##**Please contribute your examples here!!**
