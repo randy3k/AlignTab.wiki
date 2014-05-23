@@ -1,3 +1,5 @@
+**Please contribute your examples by clicking [edit](https://github.com/randy3k/AlignTab/wiki/Examples/_edit)!!**
+
 ##Example 1
 ```
 apple =   1==0
@@ -88,5 +90,3 @@ border-radius: 50%;
         border-radius: 50%;
 ```
 
-
-##**Please contribute your examples by clicking [edit](https://github.com/randy3k/AlignTab/wiki/Examples/_edit)!!**
