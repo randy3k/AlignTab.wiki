@@ -89,4 +89,4 @@ border-radius: 50%;
 ```
 
 
-##**Please contribute your examples here!!**
+##**Please contribute your examples by clicking [edit](https://github.com/randy3k/AlignTab/wiki/Examples/_edit)!!**
