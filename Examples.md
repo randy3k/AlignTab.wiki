@@ -35,14 +35,14 @@ apple & orange & grapes
 one   & two    & three
 ```
 
-- `&/c2l1` or `&/c2l` or `&/(c2l)*3` two spaces after odd columns
+- `&/c2l1` or `&/c2l` or `&/(c2l)*3`: two spaces after odd columns
 
 ```
 apple  & orange  & grapes
  one   &  two    & three
 ```
 
-- `&/llclr` each column has its own justifications
+- `&/llclr`: each column has its own justification
 
 ```
 apple & orange & grapes
