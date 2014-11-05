@@ -51,7 +51,7 @@ one   &  two   &  three
 
 ## Javascript object properties
 
-```
+```{javascript}
 var x = {
   foo: "hello",
   someLongProp: "some other value",
@@ -61,7 +61,7 @@ var x = {
 
 - `(?<=:) /l0l1f`
 
-```
+```{javascript}
 var x = {
   foo:          "hello",
   someLongProp: "some other value",
@@ -74,7 +74,7 @@ Features:
 * does not change literal objects that appear as property values
 
 ## Another Javascript example
-```
+```{javascript}
 var express = require('express'),
 http = require('http'),
 path = require('path'),
@@ -83,7 +83,7 @@ jadebrowser = require('jade-browser');
 
 `^\s*(?:var)?\s*\S|=/lr0llf2` yields
 
-```
+```{javascript}
 var express     = require('express'),
     http        = require('http'),
     path        = require('path'),
@@ -91,7 +91,7 @@ var express     = require('express'),
 ```
 
 ## CSS
-```
+```{css}
 -webkit-border-radius: 50%;
 -moz-border-radius: 50%;
 -ms-border-radius: 50%;
@@ -99,7 +99,7 @@ var express     = require('express'),
 border-radius: 50%;
 ```
 `:/r0cl`
-```
+```{css}
 -webkit-border-radius: 50%;
    -moz-border-radius: 50%;
     -ms-border-radius: 50%;
