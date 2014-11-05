@@ -1,6 +1,6 @@
 **Please contribute your examples by clicking [edit](https://github.com/randy3k/AlignTab/wiki/Examples/_edit)!!**
 
-##Example 1
+## Simple expression
 ```
 apple =   1==0
 banana =100
@@ -22,7 +22,7 @@ apple =  1==0
 banana = 100
 car =    2
 ```
-##Example 2
+## Simple table
 ```
 apple& orange &grapes
    one & two& three
@@ -72,6 +72,23 @@ var x = {
 Features:
 * keeps `:` with the property name (required by JS)
 * does not change literal objects that appear as property values
+
+## Another Javascript example
+```
+var express = require('express'),
+http = require('http'),
+path = require('path'),
+jadebrowser = require('jade-browser');
+```
+
+`^\s*(?:var)?\s*\S|=/lr0llf2` yields
+
+```
+var express     = require('express'),
+    http        = require('http'),
+    path        = require('path'),
+    jadebrowser = require('jade-browser');
+```
 
 ## CSS
 ```
