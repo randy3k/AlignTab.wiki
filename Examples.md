@@ -107,7 +107,8 @@ border-radius: 50%;
         border-radius: 50%;
 ```
 
-## Ruby DSL Statements with Options
+## Ruby
+### Ruby DSL Statements with Options
 ```ruby
   expose :id, :property, in: :summary, as: [:string]
   expose :account_id, :property, in: :summary, as: [:string]
@@ -116,4 +117,22 @@ border-radius: 50%;
 ```ruby
   expose :id,         :property, in: :summary, as: [:string]
   expose :account_id, :property, in: :summary, as: [:string]
+```
+### Ruby 1.9 Hash Syntax
+```ruby
+{
+  some: :value,
+  fruit: "kumquat",
+  animal: "dog",
+  favourite_number: 17,
+}
+```
+`\w*:/lf1`
+```ruby
+{
+  some:             :value,
+  fruit:            "kumquat",
+  animal:           "dog",
+  favourite_number: 17,
+}
 ```
