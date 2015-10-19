@@ -59,7 +59,7 @@ var x = {
 };
 ```
 
-- `(?<=:) /l0l1f`
+- `(?<=:) /l1l1f`
 
 ```{javascript}
 var x = {
