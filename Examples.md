@@ -113,7 +113,7 @@ border-radius: 50%;
   expose :id, :property, in: :summary, as: [:string]
   expose :account_id, :property, in: :summary, as: [:string]
 ```
-`(?<=:|,) /l0l1`
+`(?<=:|,) /l1l1`
 ```ruby
   expose :id,         :property, in: :summary, as: [:string]
   expose :account_id, :property, in: :summary, as: [:string]
